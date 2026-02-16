@@ -1,3 +1,6 @@
+NSANZIMANA EMMANUEL IS THE OWNER OF THIS PROJECT
+
+
 <?php
 session_start();
 require 'db.php';
